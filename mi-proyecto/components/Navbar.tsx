@@ -9,7 +9,7 @@ import { Menu, X, Phone } from "lucide-react";
 import clsx from "clsx";
 
 const navLinks = [
-  { name: "Inicio", href: "#" },
+  { name: "Inicio", href: "#inicio" },
   { name: "Servicios", href: "#servicios" },
   { name: "Mantenimiento", href: "#mantenimiento" },
   { name: "Catálogos", href: "#catalogos" },
@@ -41,7 +41,15 @@ export default function Navbar() {
     >
       <div className="container mx-auto px-4 md:px-6 flex justify-between items-center">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-3">
+        <Link 
+          href="/" 
+          className="flex items-center gap-3"
+          onClick={(e) => {
+            if (window.location.pathname === "/") {
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            }
+          }}
+        >
           <Image 
             src={logoImage} 
             alt="Soluciones Exactas Logo" 

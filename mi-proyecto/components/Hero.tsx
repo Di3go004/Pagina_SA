@@ -5,7 +5,7 @@ import { ArrowRight, MessageCircle } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[95vh] flex items-center justify-center pt-20 overflow-hidden w-full">
+    <section id="inicio" className="relative min-h-[95vh] flex items-center justify-center pt-20 overflow-hidden w-full">
       {/* Background Image & Overlay */}
       <div 
         className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
